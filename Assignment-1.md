@@ -12,3 +12,9 @@
 
 4. Video Presentation
 5. References
+[Reference 1.](https://www.youtube.com/watch?v=v-myixc6C0I)
+[Reference 2.](https://www.youtube.com/watch?v=ZpBWXTa-aIg)
+[Reference 3.](https://stackoverflow.com/questions/52785257/jsoup-arrangement-of-table-data-from-website)
+[Reference 4.](https://stackoverflow.com/questions/46899046/parsing-webpage-with-java-into-excel-and-using-hyperlinks)
+[Reference 5.](https://www.youtube.com/watch?v=go3SsnvSpOo)
+[Reference 6.](https://www.youtube.com/watch?v=qT3qheuc9bU)
